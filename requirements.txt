@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+squarify
+mysql-connector-python
+python-dotenv
+tqdm
+jupyter
+notebook
+streamlit
